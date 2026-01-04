@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Animated Todo List</title>
+<link rel="stylesheet" href="todo.css">
+</head>
+<body>
+  <div class="container" role="main" aria-label="Todo List Application">
+    <h1>My Todo List</h1>
+    <div class="input-group">
+      <input id="todo-input" type="text" aria-label="Add new todo" placeholder="Add a new todo..." autocomplete="off" />
+      <button id="add-btn" aria-label="Add todo">Add</button>
+    </div>
+    <ul id="todo-list" class="list" aria-live="polite" aria-relevant="additions removals"></ul>
+    <button id="clear-btn" class="clear-btn" aria-label="Clear all todos">Clear All</button>
+  </div>
+
+  <script src="todo.js"></script>
+</body>
+</html>
+
